@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="精河县天山果业农业科技有限公司 - 新疆枸杞产业链链主企业，国家级绿色工厂">
+<title>精河县天山果业农业科技有限公司 - 果生康品牌官网</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- EDIT: 主题色变量 - 修改绿色/橙色以更换品牌色 -->
+<style>
+/* ===== CSS变量 & 基础重置 ===== */
+:root {
+  --green: #2D8B2D;
+  --green-dark: #1a5c1a;
+  --green-light: #e8f5e9;
+  --orange: #F0982E;
+  --orange-dark: #d4780f;
+  --orange-light: #fff3e0;
+  --gold: #C8963E;
+  --text: #333;
+  --text-light: #666;
+  --text-muted: #999;
+  --bg: #fafafa;
+  --bg-gray: #f5f5f5;
+  --white: #fff;
+  --shadow: 0 2px 12px rgba(0,0,0,.08);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,.12);
+  --radius: 12px;
+  --radius-sm: 8px;
+  --transition: 0.3s ease;
+  --max-width: 1200px;
+  --nav-height: 72px;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; font-size:16px; }
+body { font-family: "PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif; color:var(--text); background:var(--bg); line-height:1.7; overflow-x:hidden; }
+
+img { max-width:100%; height:auto; display:block; }
+a { text-decoration:none; color:inherit; }
+ul,ol { list-style:none; }
+
+/* ===== 导航栏 ===== */
+.nav { position:fixed; top:0; left:0; width:100%; height:var(--nav-height); z-index:1000; display:flex; align-items:center; justify-content:space-between; padding:0 40px; transition:var(--transition); background:transparent; }
+.nav.scrolled { background:rgba(255,255,255,.96); backdrop-filter:blur(10px); box-shadow:0 2px 20px rgba(0,0,0,.08); }
+.nav.scrolled .nav-link { color:var(--text); }
+.nav.scrolled .logo-text { color:var(--green-dark); }
+
+.logo { display:flex; align-items:center; gap:10px; }
+.logo-icon { width:42px; height:42px; background:var(--green); border-radius:50%; display:flex; align-items:center; justify-content:center; color:#fff; font-size:20px; flex-shrink:0; }
+.logo-text { font-size:18px; font-weight:700; color:#fff; transition:var(--transition); white-space:nowrap; }
+.logo-text small { display:block; font-size:11px; font-weight:400; opacity:.8; }
+
+.nav-links { display:flex; gap:4px; align-items:center; }
+.nav-link { padding:8px 16px; border-radius:6px; font-size:15px; color:rgba(255,255,255,.9); transition:var(--transition); cursor:pointer; white-space:nowrap; }
+.nav-link:hover,.nav-link.active { background:var(--green); color:#fff; }
+
+.hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:8px; z-index:1001; }
+.hamburger span { display:block; width:24px; height:2px; background:#fff; transition:var(--transition); border-radius:2px; }
+.nav.scrolled .hamburger span { background:var(--text); }
+.hamburger.active span:nth-child(1) { transform:rotate(45deg) translate(5px,5px); }
+.hamburger.active span:nth-child(2) { opacity:0; }
+.hamburger.active span:nth-child(3) { transform:rotate(-45deg) translate(5px,-5px); }
+
+/* ===== Hero Section ===== */
+.hero { position:relative; width:100%; height:100vh; min-height:600px; overflow:hidden; }
+.hero-slide { position:absolute; inset:0; opacity:0; transition:opacity 1s ease; display:flex; align-items:center; justify-content:center; }
+.hero-slide.active { opacity:1; }
+.hero-slide::before { content:''; position:absolute; inset:0; background:linear-gradient(135deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.2) 100%); z-index:1; }
+.hero-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+.hero-content { position:relative; z-index:2; text-align:center; color:#fff; max-width:800px; padding:0 20px; }
+.hero-content h1 { font-size:clamp(28px,5vw,52px); font-weight:800; letter-spacing:2px; margin-bottom:16px; text-shadow:0 2px 10px rgba(0,0,0,.3); }
+.hero-content .subtitle { font-size:clamp(16px,2.5vw,22px); margin-bottom:12px; opacity:.95; }
+.hero-content .tags { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-bottom:32px; }
+.hero-content .tag { padding:6px 18px; border:1px solid rgba(255,255,255,.5); border-radius:20px; font-size:14px; backdrop-filter:blur(4px); }
+.hero-btns { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; }
+.btn { display:inline-flex; align-items:center; gap:8px; padding:14px 36px; border-radius:30px; font-size:16px; font-weight:600; cursor:pointer; transition:all .3s ease; border:none; }
+.btn-primary { background:var(--orange); color:#fff; }
+.btn-primary:hover { background:var(--orange-dark); transform:translateY(-2px); box-shadow:0 6px 24px rgba(240,152,46,.4); }
+.btn-outline { background:transparent; color:#fff; border:2px solid #fff; }
+.btn-outline:hover { background:#fff; color:var(--green-dark); transform:translateY(-2px); }
+
+.hero-dots { position:absolute; bottom:30px; left:50%; transform:translateX(-50%); z-index:3; display:flex; gap:10px; }
+.hero-dot { width:12px; height:12px; border-radius:50%; background:rgba(255,255,255,.4); cursor:pointer; transition:var(--transition); }
+.hero-dot.active { background:#fff; width:32px; border-radius:6px; }
+
+.hero-arrow { position:absolute; bottom:40px; left:50%; transform:translateX(-50%); z-index:3; color:#fff; font-size:28px; animation:bounce 2s infinite; }
+@keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0);} 50%{transform:translateX(-50%) translateY(12px);} }
+
+/* ===== Section 通用样式 ===== */
+.section { padding:80px 20px; }
+.section-header { text-align:center; margin-bottom:56px; }
+.section-header .section-icon { display:inline-flex; width:64px; height:64px; background:var(--green-light); border-radius:50%; align-items:center; justify-content:center; font-size:26px; color:var(--green); margin-bottom:16px; }
+.section-header h2 { font-size:clamp(24px,3.5vw,36px); color:var(--green-dark); margin-bottom:8px; }
+.section-header .divider { display:flex; align-items:center; justify-content:center; gap:12px; }
+.section-header .divider::before,
+.section-header .divider::after { content:''; width:40px; height:2px; background:var(--orange); border-radius:1px; }
+.section-header .divider i { color:var(--orange); font-size:12px; }
+.section-header p { color:var(--text-light); margin-top:12px; max-width:600px; margin-left:auto; margin-right:auto; }
+
+.container { max-width:var(--max-width); margin:0 auto; }
+
+/* ===== 企业简介 ===== */
+.about-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; margin-bottom:64px; }
+.about-img-wrap { position:relative; border-radius:var(--radius); overflow:hidden; }
+.about-img-wrap img { width:100%; border-radius:var(--radius); transition:transform .5s ease; }
+.about-img-wrap:hover img { transform:scale(1.03); }
+.about-img-badge { position:absolute; bottom:20px; right:20px; background:var(--orange); color:#fff; padding:12px 24px; border-radius:var(--radius-sm); font-weight:700; font-size:14px; }
+
+.about-text h3 { font-size:20px; color:var(--green-dark); margin-bottom:16px; padding-left:14px; border-left:4px solid var(--orange); }
+.about-text p { margin-bottom:12px; color:var(--text-light); font-size:15px; line-height:1.9; }
+
+.stat-cards { display:grid; grid-template-columns:repeat(4,1fr); gap:20px; margin-top:28px; }
+.stat-card { background:var(--white); border-radius:var(--radius-sm); padding:20px; text-align:center; box-shadow:var(--shadow); transition:var(--transition); }
+.stat-card:hover { transform:translateY(-4px); box-shadow:var(--shadow-lg); }
+.stat-card .num { font-size:28px; font-weight:800; color:var(--green); }
+.stat-card .num span { font-size:16px; }
+.stat-card .label { font-size:13px; color:var(--text-muted); margin-top:4px; }
+
+/* 企业文化 */
+.culture { background:var(--bg-gray); border-radius:var(--radius); padding:48px; margin-bottom:64px; }
+.culture-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; }
+.culture-card { background:var(--white); padding:28px; border-radius:var(--radius-sm); box-shadow:var(--shadow); transition:var(--transition); border-left:4px solid transparent; }
+.culture-card:hover { border-left-color:var(--green); transform:translateY(-2px); }
+.culture-card .c-icon { width:48px; height:48px; background:var(--green-light); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:20px; color:var(--green); margin-bottom:14px; }
+.culture-card h4 { font-size:17px; color:var(--green-dark); margin-bottom:8px; }
+.culture-card p { font-size:14px; color:var(--text-light); line-height:1.8; }
+.culture-card.full { grid-column:1/-1; }
+
+/* 荣誉 */
+.honors { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+.honor-card { background:linear-gradient(135deg,var(--green-light),var(--orange-light)); padding:24px 20px; border-radius:var(--radius-sm); text-align:center; transition:var(--transition); }
+.honor-card:hover { transform:translateY(-3px); box-shadow:var(--shadow); }
+.honor-card i { font-size:28px; color:var(--orange); margin-bottom:10px; }
+.honor-card h5 { font-size:14px; color:var(--green-dark); }
+.honor-card .year { font-size:12px; color:var(--text-muted); margin-top:4px; }
+
+/* ===== 产品系列 ===== */
+.product-tabs { display:flex; justify-content:center; gap:8px; flex-wrap:wrap; margin-bottom:40px; }
+.product-tab { padding:10px 22px; border-radius:24px; font-size:14px; cursor:pointer; transition:var(--transition); background:var(--white); border:1px solid #e0e0e0; color:var(--text-light); font-weight:500; }
+.product-tab:hover,.product-tab.active { background:var(--green); color:#fff; border-color:var(--green); }
+
+.product-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:24px; }
+.product-card { background:var(--white); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); transition:var(--transition); display:flex; flex-direction:column; }
+.product-card:hover { transform:translateY(-6px); box-shadow:var(--shadow-lg); }
+.product-img { width:100%; height:260px; background:var(--bg-gray); display:flex; align-items:center; justify-content:center; color:var(--text-muted); font-size:14px; position:relative; overflow:hidden; }
+.product-img img { width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+.product-card:hover .product-img img { transform:scale(1.05); }
+.product-img .ph { position:absolute; font-size:13px; color:var(--text-muted); background:rgba(255,255,255,.9); padding:6px 12px; border-radius:4px; }
+.product-body { padding:24px; flex:1; display:flex; flex-direction:column; }
+.product-body .p-type { font-size:12px; color:var(--orange); font-weight:600; text-transform:uppercase; letter-spacing:1px; margin-bottom:6px; }
+.product-body h4 { font-size:18px; color:var(--green-dark); margin-bottom:8px; }
+.product-body .p-desc { font-size:14px; color:var(--text-light); line-height:1.7; flex:1; margin-bottom:16px; }
+.product-body .p-specs { display:flex; gap:16px; padding-top:14px; border-top:1px solid #eee; }
+.product-body .p-spec { text-align:center; }
+.product-body .p-spec .val { font-size:15px; font-weight:700; color:var(--text); }
+.product-body .p-spec .lbl { font-size:12px; color:var(--text-muted); }
+.product-body .p-price { display:inline-block; padding:4px 14px; background:var(--orange-light); color:var(--orange-dark); border-radius:14px; font-weight:700; font-size:15px; margin-top:12px; align-self:flex-start; }
+
+/* ===== 生产实力 ===== */
+.strength-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; margin-bottom:56px; }
+.strength-img { border-radius:var(--radius); overflow:hidden; }
+.strength-img img { width:100%; border-radius:var(--radius); }
+.production-lines { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+.pline-card { background:var(--white); padding:24px 16px; text-align:center; border-radius:var(--radius-sm); box-shadow:var(--shadow); transition:var(--transition); }
+.pline-card:hover { transform:translateY(-3px); }
+.pline-card .pl-icon { width:56px; height:56px; background:var(--green-light); border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-size:24px; color:var(--green); margin-bottom:12px; }
+.pline-card h5 { font-size:14px; color:var(--text); }
+
+.exhibition { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; margin-top:56px; }
+.exhibition-content h3 { font-size:20px; color:var(--green-dark); margin-bottom:16px; padding-left:14px; border-left:4px solid var(--orange); }
+.exhibition-content ul li { padding:8px 0; color:var(--text-light); display:flex; align-items:center; gap:10px; }
+.exhibition-content ul li i { color:var(--green); font-size:14px; }
+.exhibition-img { border-radius:var(--radius); overflow:hidden; }
+.exhibition-img img { width:100%; border-radius:var(--radius); }
+
+/* ===== 发展历程 ===== */
+.timeline { position:relative; padding:20px 0; }
+.timeline::before { content:''; position:absolute; left:50%; top:0; bottom:0; width:3px; background:linear-gradient(to bottom,var(--green),var(--orange)); transform:translateX(-50%); border-radius:2px; }
+.timeline-item { display:flex; align-items:flex-start; margin-bottom:48px; opacity:0; transform:translateY(30px); transition:all .6s ease; }
+.timeline-item.visible { opacity:1; transform:translateY(0); }
+.timeline-item:nth-child(odd) { flex-direction:row; }
+.timeline-item:nth-child(even) { flex-direction:row-reverse; }
+.timeline-dot { flex-shrink:0; width:20px; height:20px; background:var(--orange); border-radius:50%; border:4px solid #fff; box-shadow:0 0 0 2px var(--orange); margin:24px calc(50% - 10px); position:absolute; left:0; right:0; z-index:2; }
+.timeline-content { width:calc(50% - 48px); background:var(--white); padding:28px; border-radius:var(--radius); box-shadow:var(--shadow); position:relative; }
+.timeline-content .year { font-size:28px; font-weight:800; color:var(--green); margin-bottom:6px; }
+.timeline-content h4 { font-size:18px; color:var(--text); margin-bottom:10px; }
+.timeline-content p { font-size:14px; color:var(--text-light); line-height:1.8; }
+.timeline-img { width:calc(50% - 48px); border-radius:var(--radius); overflow:hidden; }
+.timeline-img img { width:100%; }
+
+/* ===== 联系我们 ===== */
+.contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+.contact-info h3 { font-size:20px; color:var(--green-dark); margin-bottom:24px; }
+.contact-item { display:flex; gap:14px; margin-bottom:20px; align-items:flex-start; }
+.contact-item .ci-icon { width:44px; height:44px; background:var(--green-light); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--green); font-size:18px; flex-shrink:0; }
+.contact-item .ci-text h5 { font-size:15px; color:var(--text); margin-bottom:2px; }
+.contact-item .ci-text p { font-size:14px; color:var(--text-light); }
+.contact-form { background:var(--white); padding:36px; border-radius:var(--radius); box-shadow:var(--shadow); }
+.contact-form h3 { font-size:20px; color:var(--green-dark); margin-bottom:24px; }
+.form-group { margin-bottom:18px; }
+.form-group label { display:block; font-size:14px; font-weight:600; color:var(--text); margin-bottom:6px; }
+.form-group input,.form-group select,.form-group textarea { width:100%; padding:12px 16px; border:1px solid #ddd; border-radius:var(--radius-sm); font-size:15px; font-family:inherit; transition:var(--transition); background:var(--bg); }
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus { outline:none; border-color:var(--green); box-shadow:0 0 0 3px rgba(45,139,45,.1); }
+.form-group textarea { height:120px; resize:vertical; }
+.form-submit { width:100%; padding:14px; background:var(--green); color:#fff; border:none; border-radius:var(--radius-sm); font-size:16px; font-weight:600; cursor:pointer; transition:var(--transition); }
+.form-submit:hover { background:var(--green-dark); }
+.form-note { font-size:13px; color:var(--text-muted); margin-top:12px; text-align:center; }
+
+/* 合作品牌 */
+.partners { margin-top:56px; text-align:center; }
+.partners h3 { font-size:18px; color:var(--text-light); margin-bottom:24px; }
+.partner-logos { display:flex; gap:32px; justify-content:center; flex-wrap:wrap; align-items:center; }
+.partner-logo { padding:16px 24px; background:var(--white); border-radius:var(--radius-sm); box-shadow:var(--shadow); font-weight:600; color:var(--text-muted); font-size:14px; transition:var(--transition); }
+.partner-logo:hover { color:var(--green); }
+
+/* ===== Footer ===== */
+.footer { background:#1a1a1a; color:#ccc; padding:48px 20px 20px; }
+.footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:40px; max-width:var(--max-width); margin:0 auto 32px; }
+.footer-brand h3 { color:#fff; font-size:20px; margin-bottom:12px; }
+.footer-brand p { font-size:14px; line-height:1.8; }
+.footer-brand .f-eng { font-size:12px; color:#888; margin-top:8px; }
+.footer-col h4 { color:#fff; font-size:16px; margin-bottom:16px; }
+.footer-col ul li { margin-bottom:8px; }
+.footer-col ul li a { color:#aaa; font-size:14px; transition:var(--transition); }
+.footer-col ul li a:hover { color:var(--orange); }
+.footer-bottom { max-width:var(--max-width); margin:0 auto; padding-top:20px; border-top:1px solid #333; text-align:center; font-size:13px; color:#888; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+.footer-badges { display:flex; gap:12px; }
+.footer-badges span { padding:4px 12px; border:1px solid #444; border-radius:4px; font-size:12px; }
+
+/* ===== 回到顶部 ===== */
+.back-top { position:fixed; bottom:30px; right:30px; width:44px; height:44px; background:var(--green); color:#fff; border-radius:50%; display:flex; align-items:center; justify-content:center; cursor:pointer; opacity:0; visibility:hidden; transition:var(--transition); z-index:999; box-shadow:var(--shadow); font-size:18px; }
+.back-top.visible { opacity:1; visibility:visible; }
+.back-top:hover { background:var(--green-dark); transform:translateY(-3px); }
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px) {
+  .about-grid,.strength-grid,.exhibition { grid-template-columns:1fr; }
+  .stat-cards { grid-template-columns:repeat(2,1fr); }
+  .honors { grid-template-columns:repeat(2,1fr); }
+  .production-lines { grid-template-columns:repeat(2,1fr); }
+  .culture-grid { grid-template-columns:1fr; }
+  .product-grid { grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); }
+  .timeline::before { left:28px; }
+  .timeline-item,.timeline-item:nth-child(even) { flex-direction:column; padding-left:56px; }
+  .timeline-content,.timeline-img { width:100%; }
+  .timeline-dot { left:19px; right:auto; }
+  .contact-grid { grid-template-columns:1fr; }
+  .footer-grid { grid-template-columns:1fr 1fr; }
+}
+
+@media (max-width:768px) {
+  .nav { padding:0 16px; }
+  .nav-links { position:fixed; top:0; right:-100%; width:260px; height:100vh; background:#fff; flex-direction:column; padding:80px 24px 24px; gap:0; transition:var(--transition); box-shadow:-4px 0 20px rgba(0,0,0,.1); }
+  .nav-links.active { right:0; }
+  .nav-link { color:var(--text); padding:14px 0; width:100%; border-bottom:1px solid #eee; border-radius:0; }
+  .hamburger { display:flex; }
+
+  .section { padding:56px 16px; }
+  .hero-content h1 { font-size:26px; }
+  .stat-cards { grid-template-columns:1fr 1fr; gap:12px; }
+  .honors { grid-template-columns:1fr 1fr; gap:10px; }
+  .honor-card { padding:16px 12px; }
+  .honor-card h5 { font-size:12px; }
+  .product-grid { grid-template-columns:1fr; }
+  .product-tabs { gap:6px; }
+  .product-tab { padding:8px 14px; font-size:12px; }
+  .production-lines { grid-template-columns:1fr 1fr; }
+  .culture { padding:24px; }
+  .contact-form { padding:24px; }
+  .footer-grid { grid-template-columns:1fr; text-align:center; }
+  .footer-bottom { flex-direction:column; align-items:center; }
+  .back-top { bottom:16px; right:16px; width:40px; height:40px; font-size:16px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 导航栏 ===== -->
+<nav class="nav" id="navbar">
+  <div class="logo">
+    <div class="logo-icon"><i class="fa-solid fa-leaf"></i></div>
+    <!-- EDIT: 公司名称 -->
+    <span class="logo-text">天山果业<small>果生康品牌</small></span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a class="nav-link active" href="#home" onclick="closeNav()">首页</a></li>
+    <li><a class="nav-link" href="#about" onclick="closeNav()">企业简介</a></li>
+    <li><a class="nav-link" href="#products" onclick="closeNav()">产品系列</a></li>
+    <li><a class="nav-link" href="#production" onclick="closeNav()">生产实力</a></li>
+    <li><a class="nav-link" href="#history" onclick="closeNav()">发展历程</a></li>
+    <li><a class="nav-link" href="#contact" onclick="closeNav()">联系我们</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleNav()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- ===== 首页 Hero ===== -->
+<section class="hero" id="home">
+  <div class="hero-slide active">
+    <!-- IMG: 首页轮播图1 - 种植基地全景 -->
+    <div class="hero-bg" style="background:linear-gradient(135deg,#1a5c1a,#2D8B2D,#6abf69);"></div>
+    <div class="hero-content">
+      <h1>自然精选 · 健康好味</h1>
+      <p class="subtitle">精河县天山果业农业科技有限公司</p>
+      <div class="tags">
+        <span class="tag">新疆枸杞产业链链主企业</span>
+        <span class="tag">国家级绿色工厂</span>
+        <span class="tag">专精特新企业</span>
+      </div>
+      <div class="hero-btns">
+        <a href="#products" class="btn btn-primary"><i class="fa-solid fa-shop"></i> 了解产品</a>
+        <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-phone"></i> 联系我们</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <!-- IMG: 首页轮播图2 - 工厂外观 -->
+    <div class="hero-bg" style="background:linear-gradient(135deg,#c0392b,#e67e22,#f39c12);"></div>
+    <div class="hero-content">
+      <h1>16000㎡精深加工基地</h1>
+      <p class="subtitle">13条现代化生产线 · 20000亩绿色枸杞种植基地</p>
+      <div class="hero-btns">
+        <a href="#production" class="btn btn-primary"><i class="fa-solid fa-industry"></i> 生产实力</a>
+        <a href="#about" class="btn btn-outline"><i class="fa-solid fa-building"></i> 了解更多</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-slide">
+    <!-- IMG: 首页轮播图3 - 产品组合 -->
+    <div class="hero-bg" style="background:linear-gradient(135deg,#2c3e50,#3498db,#2ecc71);"></div>
+    <div class="hero-content">
+      <h1>30余款健康产品</h1>
+      <p class="subtitle">以"精河枸杞"为核心原料 · 荣获100余项金奖</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn btn-primary"><i class="fa-solid fa-star"></i> 查看产品</a>
+        <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-handshake"></i> 合作洽谈</a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-dots" id="heroDots">
+    <span class="hero-dot active" data-i="0"></span>
+    <span class="hero-dot" data-i="1"></span>
+    <span class="hero-dot" data-i="2"></span>
+  </div>
+  <div class="hero-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+</section>
+
+<!-- ===== 企业简介 ===== -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-icon"><i class="fa-solid fa-building"></i></div>
+      <h2>企业简介</h2>
+      <div class="divider"><i class="fa-solid fa-seedling"></i></div>
+      <p>精河县天山果业农业科技有限公司 · 枸杞行业领域首屈一指的明星企业</p>
+    </div>
+
+    <!-- 公司概况 -->
+    <div class="about-grid">
+      <div class="about-img-wrap">
+        <!-- IMG: 企业简介-公司外观 -->
+        <div style="width:100%;height:400px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9,#a5d6a7);display:flex;align-items:center;justify-content:center;color:#2D8B2D;font-size:14px;">公司外观 / 办公楼</div>
+        <div class="about-img-badge">成立 2014 年</div>
+      </div>
+      <div class="about-text">
+        <h3>公司概况</h3>
+        <p>精河县天山果业农业科技有限公司成立于<strong>2014年7月</strong>，注册资金<strong>2000万元</strong>。公司坐落于新疆最大的枸杞种植生产基地——<strong>精河县</strong>。</p>
+        <p>作为<strong>自治区级农业产业化重点龙头企业</strong>、<strong>高新技术企业</strong>、<strong>专精特新中小企业</strong>、<strong>国家级绿色工厂</strong>、<strong>自治区级企业技术中心</strong>、<strong>新疆枸杞产业链链主企业</strong>以及<strong>精河枸杞协会会长单位</strong>，新的社会阶层人士联谊会会长单位，是枸杞行业领域首屈一指的明星企业。</p>
+        <div class="stat-cards">
+          <div class="stat-card">
+            <div class="num">20000<span>亩</span></div>
+            <div class="label">绿色高品质枸杞种植基地</div>
+          </div>
+          <div class="stat-card">
+            <div class="num">16000<span>㎡</span></div>
+            <div class="label">规模化精深加工厂</div>
+          </div>
+          <div class="stat-card">
+            <div class="num">13<span>条</span></div>
+            <div class="label">枸杞精深加工生产线</div>
+          </div>
+          <div class="stat-card">
+            <div class="num">2500<span>㎡</span></div>
+            <div class="label">运营标准冷库</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 企业文化 -->
+    <div class="culture">
+      <div class="section-header">
+        <h2>企业文化</h2>
+        <div class="divider"><i class="fa-solid fa-heart"></i></div>
+      </div>
+      <div class="culture-grid">
+        <div class="culture-card">
+          <div class="c-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <h4>企业目标</h4>
+          <p>环境优美，技术领先，效益优良，员工幸福</p>
+        </div>
+        <div class="culture-card">
+          <div class="c-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+          <h4>企业价值观</h4>
+          <p>履行社会责任，追求卓越业绩<br>关注员工发展，创建和谐企业</p>
+        </div>
+        <div class="culture-card">
+          <div class="c-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h4>发展理念</h4>
+          <p>坚持创新驱动战略，打造循环经济发展新模式，实现绿色高质量发展</p>
+        </div>
+        <div class="culture-card">
+          <div class="c-icon"><i class="fa-solid fa-hand-fist"></i></div>
+          <h4>企业精神</h4>
+          <p>团结 · 奉献 · 拼搏 · 创新</p>
+        </div>
+        <div class="culture-card full">
+          <div class="c-icon"><i class="fa-solid fa-crown"></i></div>
+          <h4>品牌理念</h4>
+          <p><strong>"优质、创新、健康、时尚、扶贫"</strong>——自然精挑细选，只为成就极致绿色健康。全力倾心铸就原生态、纯天然的卓越枸杞，以灵动之姿巧妙融汇中医养生文化、天然无污染的绿色果品以及传承养生智慧理念。从每一颗枸杞的精心挑选，到对养生理念的深度融合，始终坚守对自然的尊崇与对健康的执着追求，引领健康品质生活新潮流。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 公司荣誉 -->
+    <div class="section-header">
+      <h2>公司荣誉</h2>
+      <div class="divider"><i class="fa-solid fa-trophy"></i></div>
+      <p>通过ISO9001、ISO22000、HACCP和"新品"认证 · 656项农残检测 · 荣获100余项金奖</p>
+    </div>
+    <div class="honors">
+      <div class="honor-card">
+        <i class="fa-solid fa-certificate"></i>
+        <h5>ISO9001 / ISO22000<br>HACCP 认证</h5>
+        <span class="year">国际质量管理体系</span>
+      </div>
+      <div class="honor-card">
+        <i class="fa-solid fa-medal"></i>
+        <h5>蒙特奖<br>国际健康膳食类金奖</h5>
+        <span class="year">2017年</span>
+      </div>
+      <div class="honor-card">
+        <i class="fa-solid fa-award"></i>
+        <h5>绿色食品博览会金奖<br>等100余项</h5>
+        <span class="year">2021年</span>
+      </div>
+      <div class="honor-card">
+        <i class="fa-solid fa-leaf"></i>
+        <h5>国家绿色食品认证<br>专精特新企业</h5>
+        <span class="year">2024年</span>
+      </div>
+      <div class="honor-card">
+        <i class="fa-solid fa-building-columns"></i>
+        <h5>入驻中欧地理标志<br>文化贸易馆·悉尼馆</h5>
+        <span class="year">2024年</span>
+      </div>
+      <div class="honor-card">
+        <i class="fa-solid fa-file-shield"></i>
+        <h5>全国知识产权<br>优势企业</h5>
+        <span class="year">国家级认定</span>
+      </div>
+      <div class="honor-card">
+        <i class="fa-solid fa-microchip"></i>
+        <h5>国家授权专利<br>技术7项</h5>
+        <span class="year">持续创新</span>
+      </div>
+      <div class="honor-card">
+        <i class="fa-solid fa-star"></i>
+        <h5>自治区重点龙头<br>企业等30余项荣誉</h5>
+        <span class="year">综合实力认证</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 产品系列 ===== -->
+<section class="section" id="products" style="background:var(--bg-gray);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-icon"><i class="fa-solid fa-apple-whole"></i></div>
+      <h2>产品系列</h2>
+      <div class="divider"><i class="fa-solid fa-gem"></i></div>
+      <p>以"精河枸杞"为核心原料 · 开发30余款健康产品 · 26项专利 · 17项企业标准</p>
+    </div>
+
+    <div class="product-tabs" id="productTabs">
+      <button class="product-tab active" data-cat="all">全部产品</button>
+      <button class="product-tab" data-cat="dry">枸杞干果类</button>
+      <button class="product-tab" data-cat="beer">精酿啤酒类</button>
+      <button class="product-tab" data-cat="puree">枸杞原浆类</button>
+      <button class="product-tab" data-cat="wine">枸杞酒类</button>
+      <button class="product-tab" data-cat="other">其他产品</button>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+      <!-- 产品1：小金豆 -->
+      <div class="product-card" data-cat="dry">
+        <!-- IMG: 产品-小金豆 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#d4a574,#c9956b,#b8845d);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph">果生康小金豆</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞干果类</span>
+          <h4>果生康小金豆</h4>
+          <p class="p-desc">绿色枸杞干果，粒大饱满，果肉厚实多汁。源自优质产地，凝聚着大自然的精华与恩赐。是健康生活的良伴，也是品味自然之美的上佳选择。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">100克</div><div class="lbl">规格/袋</div></div>
+          </div>
+          <!-- EDIT: 产品价格 -->
+          <span class="p-price">¥19.9/袋</span>
+        </div>
+      </div>
+      <!-- 产品2：白领装 -->
+      <div class="product-card" data-cat="dry">
+        <!-- IMG: 产品-白领装 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#f5f0e8,#e8dcc8,#ddd0b8);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph">果生康白领装</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞干果类</span>
+          <h4>果生康白领装</h4>
+          <p class="p-desc">粒大饱满、皮薄肉厚。每盒内含精选大颗粒枸杞，独立分装为25小袋，方便携带与食用。荣获"新疆礼物"称号，实乃馈赠亲友、养生自享之佳品。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">10克×21袋</div><div class="lbl">规格</div></div>
+          </div>
+          <span class="p-price">¥56/袋</span>
+        </div>
+      </div>
+      <!-- 产品3：家庭装 -->
+      <div class="product-card" data-cat="dry">
+        <!-- IMG: 产品-家庭装 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9,#a5d6a7);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph">果生康家庭装</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞干果类</span>
+          <h4>果生康家庭装</h4>
+          <p class="p-desc">枸杞颗粒硕大饱满，果皮纤薄，果肉厚实。每袋重达250克，皆为精心挑选的大颗粒果实。荣获"新疆礼物"称号。实乃馈赠亲友的绝佳之选，亦是养生自享的上乘佳品。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">500克</div><div class="lbl">规格/袋</div></div>
+          </div>
+          <span class="p-price">¥78/袋</span>
+        </div>
+      </div>
+      <!-- 产品4：商务装 -->
+      <div class="product-card" data-cat="dry">
+        <!-- IMG: 产品-商务装 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#37474f,#455a64,#546e7a);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#ccc;">果生康商务装</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞干果类</span>
+          <h4>果生康商务装</h4>
+          <p class="p-desc">源自纯净天然之地。每一盒中精心装有十五袋枸杞，颗颗精选，粒大饱满，皮薄肉厚。是商务往来中传递健康与关爱的理想之选，亦是品味生活、滋养身心的上佳之品。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">10克×15袋</div><div class="lbl">规格/盒</div></div>
+          </div>
+          <span class="p-price">¥58/袋</span>
+        </div>
+      </div>
+      <!-- 产品5：小丝路 -->
+      <div class="product-card" data-cat="dry">
+        <!-- IMG: 产品-小丝路 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#fff3e0,#ffe0b2,#ffcc80);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph">果生康小丝路</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞干果类</span>
+          <h4>果生康小丝路</h4>
+          <p class="p-desc">绿色枸杞干果，散发着自然的魅力与生机。每袋中精心装有25包，颗颗皆是精选之作。粒大饱满，果肉厚实多汁。健康生活的良伴，品味自然之美的上佳选择。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">10克×25袋</div><div class="lbl">规格</div></div>
+          </div>
+          <span class="p-price">¥78/袋</span>
+        </div>
+      </div>
+      <!-- 产品6：锁鲜枸杞 -->
+      <div class="product-card" data-cat="dry">
+        <!-- IMG: 产品-锁鲜枸杞 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#b71c1c,#d32f2f,#e53935);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">果生康锁鲜枸杞</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞干果类 · 锁鲜</span>
+          <h4>果生康锁鲜枸杞</h4>
+          <p class="p-desc">采摘2小时内完成清洗分拣，-45℃低温真空锁鲜或气调保鲜处理，从温度、氧气、光照三方面阻断氧化与微生物滋生，让枸杞长期保持刚采摘时的鲜亮色泽与饱满质感。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">168克×3罐</div><div class="lbl">规格/盒</div></div>
+          </div>
+          <span class="p-price">¥328/盒</span>
+        </div>
+      </div>
+      <!-- 产品7：红枸杞精酿啤酒 -->
+      <div class="product-card" data-cat="beer">
+        <!-- IMG: 产品-红枸杞啤酒500ml -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#8B0000,#B22222,#DC143C);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">夏迩希里 · 红枸杞精酿啤酒</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精酿啤酒类</span>
+          <h4>红枸杞精酿啤酒（夏迩希里）</h4>
+          <p class="p-desc">将红枸杞的养生精华与精酿工艺完美融合。每一口都能感受到浓郁的麦香与红枸杞的醇厚甘甜，口感细腻丰富，层次分明。健康与时尚的象征。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">500克×12罐</div><div class="lbl">规格/件</div></div>
+          </div>
+          <span class="p-price">¥12/罐</span>
+        </div>
+      </div>
+      <!-- 产品8：黑枸杞精酿啤酒 -->
+      <div class="product-card" data-cat="beer">
+        <!-- IMG: 产品-黑枸杞啤酒500ml -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#1a1a2e,#16213e,#0f3460);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#ccc;">夏迩希里 · 黑枸杞精酿啤酒</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精酿啤酒类</span>
+          <h4>黑枸杞精酿啤酒（夏迩希里）</h4>
+          <p class="p-desc">将珍贵的黑枸杞与精湛的精酿工艺巧妙结合，缔造出令人惊艳的独特风味。口感醇厚饱满，层次丰富多变。不仅仅是饮品，更是健康与品质的象征。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">500克×12罐</div><div class="lbl">规格/件</div></div>
+          </div>
+          <span class="p-price">¥13/罐</span>
+        </div>
+      </div>
+      <!-- 产品9：红枸杞精酿啤酒1L 4度 -->
+      <div class="product-card" data-cat="beer">
+        <!-- IMG: 产品-红枸杞啤酒1L-4度 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#c62828,#e53935,#ef5350);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">夏迩希里 1L 4°</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精酿啤酒类</span>
+          <h4>红枸杞精酿啤酒1升 4度</h4>
+          <p class="p-desc">啤酒色泽红润动人，将精湛的酿造工艺与精选的红枸杞完美融合，每一口都能品尝到浓郁的麦香与红枸杞的醇厚甘甜，口感丰富而有层次。生活中不可或缺的佳酿之选。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">1升×6罐</div><div class="lbl">规格/件</div></div>
+            <div class="p-spec"><div class="val">4°</div><div class="lbl">酒精度</div></div>
+          </div>
+          <span class="p-price">¥26/罐</span>
+        </div>
+      </div>
+      <!-- 产品10：红枸杞精酿啤酒1L 4.6度 -->
+      <div class="product-card" data-cat="beer">
+        <!-- IMG: 产品-红枸杞啤酒1L-4.6度 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#b71c1c,#c62828,#d32f2f);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">夏迩希里 1L 4.6°</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精酿啤酒类</span>
+          <h4>红枸杞精酿啤酒1升 4.6度</h4>
+          <p class="p-desc">满满1升的容量，4.6度精准把握微醺之妙。将精湛的酿造工艺与红枸杞巧妙融合，口感丰富细腻，余味悠长而令人陶醉。堪称酒中瑰宝，生活中不可或缺的佳酿之选。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">1升×6罐</div><div class="lbl">规格/件</div></div>
+            <div class="p-spec"><div class="val">4.6°</div><div class="lbl">酒精度</div></div>
+          </div>
+          <span class="p-price">¥28/罐</span>
+        </div>
+      </div>
+      <!-- 产品11：杞花香枸杞精酿啤酒 -->
+      <div class="product-card" data-cat="beer">
+        <!-- IMG: 产品-杞花香啤酒1L -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#4a148c,#6a1b9a,#8e24aa);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">杞花香 1L 4°</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精酿啤酒类</span>
+          <h4>杞花香枸杞精酿啤酒1升 4度</h4>
+          <p class="p-desc">啤酒色泽红润动人，将精湛的酿造工艺与精选的红枸杞完美融合，每一口都能品尝到浓郁的麦香与红枸杞的醇厚甘甜，口感丰富而有层次。无论是热闹聚会还是独自品味，都是生活中不可或缺的佳酿之选。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">1升×6罐</div><div class="lbl">规格/件</div></div>
+            <div class="p-spec"><div class="val">4°</div><div class="lbl">酒精度</div></div>
+          </div>
+        </div>
+      </div>
+      <!-- 产品12：黑枸杞精酿啤酒1L 4.6度 -->
+      <div class="product-card" data-cat="beer">
+        <!-- IMG: 产品-黑枸杞啤酒1L-4.6度 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#0d0d0d,#1a1a1a,#2d2d2d);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#ccc;">夏迩希里 1L 4.6°</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精酿啤酒类</span>
+          <h4>黑枸杞精酿啤酒1升 4.6度</h4>
+          <p class="p-desc">犹如神秘宝藏般散发着迷人魅力。4.6度的酒精度，啤酒色泽深沉如墨玉，精湛的酿造工艺与珍贵的黑枸杞完美融合，口感醇厚饱满，堪称啤酒中珍品，是品质生活的绝佳之选。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">1升×6罐</div><div class="lbl">规格/件</div></div>
+            <div class="p-spec"><div class="val">4.6°</div><div class="lbl">酒精度</div></div>
+          </div>
+          <span class="p-price">¥30/罐</span>
+        </div>
+      </div>
+      <!-- 产品13：枸杞原浆 (袋装) -->
+      <div class="product-card" data-cat="puree">
+        <!-- IMG: 产品-枸杞原浆袋装 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#e65100,#f57c00,#ff9800);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">果生康枸杞原浆</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞原浆类</span>
+          <h4>枸杞原浆（袋装）</h4>
+          <p class="p-desc">从枝头的鲜果到美味的原浆，整个过程不超过6小时，NFC非浓缩还原。集天地之灵韵，采自枸杞之乡，承阳光之暖，融雪水之纯。滋养之道，宛如春风拂体，润心润肺。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">50ml×12袋</div><div class="lbl">规格/盒</div></div>
+          </div>
+          <span class="p-price">¥128/盒</span>
+        </div>
+      </div>
+      <!-- 产品14：胶原蛋白肽 -->
+      <div class="product-card" data-cat="puree">
+        <!-- IMG: 产品-胶原蛋白肽 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#fce4ec,#f8bbd0,#f48fb1);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph">果生康胶原蛋白肽</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞复合原浆类</span>
+          <h4>枸杞原浆胶原蛋白肽饮品</h4>
+          <p class="p-desc">鲜美的枸杞原浆与珍贵的胶原蛋白肽完美融合，创造出独特而令人惊艳的口感与功效。富含多种营养成分，为你的身体注入满满的活力与光彩。追求健康美丽人士的理想之选。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">50ml×12袋</div><div class="lbl">规格/盒</div></div>
+          </div>
+          <span class="p-price">¥169/盒</span>
+        </div>
+      </div>
+      <!-- 产品15：西梅原浆 -->
+      <div class="product-card" data-cat="puree">
+        <!-- IMG: 产品-西梅原浆 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#4a148c,#7b1fa2,#9c27b0);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">果生康西梅原浆</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞复合原浆类</span>
+          <h4>枸杞西梅原浆</h4>
+          <p class="p-desc">将西梅原浆与枸杞原浆搭配，枸杞原浆滋养身体、增强免疫力，西梅原浆调节肠道、抗氧化，二者相辅相成，为消费者提供更为全面、优质的健康呵护。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">50ml×12袋</div><div class="lbl">规格/盒</div></div>
+          </div>
+          <span class="p-price">¥98/盒</span>
+        </div>
+      </div>
+      <!-- 产品16：番茄原浆 -->
+      <div class="product-card" data-cat="puree">
+        <!-- IMG: 产品-番茄原浆 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#bf360c,#d84315,#e64a19);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">果生康番茄原浆</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞复合原浆类</span>
+          <h4>枸杞番茄原浆</h4>
+          <p class="p-desc">将枸杞多糖与番茄红素精妙复配，打造"滋养+抗衰"双重健康价值。健身后饮用迅速补充营养；熬夜时来一杯对抗自由基；轻养生期间为日常保健助力。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">50ml×12袋</div><div class="lbl">规格/盒</div></div>
+          </div>
+          <span class="p-price">¥88/盒</span>
+        </div>
+      </div>
+      <!-- 产品17：礼盒原浆 -->
+      <div class="product-card" data-cat="puree">
+        <!-- IMG: 产品-礼盒原浆 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#b71c1c,#d32f2f,#e57373);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">杞实枣礼盒</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞礼盒原浆类</span>
+          <h4>枸杞礼盒原浆</h4>
+          <p class="p-desc">精选新疆枸杞，营养丰富；红枣搭配，补气养血；黑加仑加持，富含抗氧化剂；玫瑰茄增色，美容养颜。<br><em>"杞实枣想和你在一起"</em></p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">50ml×10瓶</div><div class="lbl">规格/盒</div></div>
+          </div>
+          <span class="p-price">¥198/盒</span>
+        </div>
+      </div>
+      <!-- 产品18：瓶装原浆 -->
+      <div class="product-card" data-cat="puree">
+        <!-- IMG: 产品-瓶装原浆 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#e65100,#ef6c00,#f57c00);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">果生康原浆瓶装</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞原浆类</span>
+          <h4>枸杞原浆（瓶装）</h4>
+          <p class="p-desc">NFC非浓缩还原，6小时鲜果到原浆。集天地之灵韵，采自枸杞之乡，承阳光之暖，融雪水之纯。滋养之道，宛如春风拂体，润心润肺。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">50ml×10瓶</div><div class="lbl">规格/盒</div></div>
+          </div>
+          <span class="p-price">¥158/盒</span>
+        </div>
+      </div>
+      <!-- 产品19：精河红蒙古王酒 -->
+      <div class="product-card" data-cat="wine">
+        <!-- IMG: 产品-红蒙古王酒 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#5d4037,#795548,#8d6e63);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">精河红蒙古王酒</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精河枸杞酒类</span>
+          <h4>精河红蒙古王酒</h4>
+          <p class="p-desc">巧妙地将枸杞的独特魅力与传统酿酒工艺相融合，成就别具一格的杞香型口感。每一滴酒都散发着醇厚浓郁的香气，入口细腻顺滑，余味悠长而令人陶醉。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">500ml×6</div><div class="lbl">规格/件</div></div>
+          </div>
+          <span class="p-price">¥178/瓶</span>
+        </div>
+      </div>
+      <!-- 产品20：霸道男人酒 -->
+      <div class="product-card" data-cat="wine">
+        <!-- IMG: 产品-霸道男人酒 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#263238,#37474f,#455a64);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#ccc;">霸道男人酒</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精河枸杞补酒类</span>
+          <h4>霸道男人酒</h4>
+          <p class="p-desc">专为男性精心打造的非凡佳酿。纯原浆枸杞蒸馏酒作为基酒，凭借精选枸杞、桑葚、沙漠肉苁蓉、覆盆子等原料，赋予此酒醇厚浓郁的口感与迷人的香气，为男性健康强力助力。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">125ml×20</div><div class="lbl">规格/件</div></div>
+          </div>
+          <span class="p-price">¥28/瓶</span>
+        </div>
+      </div>
+      <!-- 产品21：32度河精补酒 -->
+      <div class="product-card" data-cat="wine">
+        <!-- IMG: 产品-河精补酒 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#1b5e20,#2e7d32,#388e3c);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">32°河精补酒</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精河枸杞补酒类</span>
+          <h4>32度河精补酒</h4>
+          <p class="p-desc">专为男性精心打造的非凡佳酿。纯原浆枸杞蒸馏酒作为基酒，凭借精选枸杞、桑葚、沙漠肉苁蓉等原料，赋予了此酒醇厚浓郁的口感与迷人的香气，为男性健康强力助力。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">125ml×10</div><div class="lbl">规格/件</div></div>
+          </div>
+          <span class="p-price">¥18/瓶</span>
+        </div>
+      </div>
+      <!-- 产品22：精河蓝色经典 -->
+      <div class="product-card" data-cat="wine">
+        <!-- IMG: 产品-蓝色经典 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#0d47a1,#1565c0,#1976d2);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">精河蓝色经典</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精河枸杞酒类</span>
+          <h4>精河蓝色经典</h4>
+          <p class="p-desc">将枸杞的独特风味与精湛的酿酒工艺完美融合，呈现出别具一格的杞香型口感。每一滴都散发着浓郁的香气，入口醇厚绵柔，余味悠长。不仅是美酒佳酿，更是好运与福气的象征。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">500ml×6</div><div class="lbl">规格/件</div></div>
+          </div>
+          <span class="p-price">¥88/瓶</span>
+        </div>
+      </div>
+      <!-- 产品23：精河鸿运当头 -->
+      <div class="product-card" data-cat="wine">
+        <!-- IMG: 产品-鸿运当头 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#b71c1c,#c62828,#d32f2f);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">精河鸿运当头</span></div></div>
+        <div class="product-body">
+          <span class="p-type">精河枸杞酒类</span>
+          <h4>精河鸿运当头</h4>
+          <p class="p-desc">将枸杞的独特风味与精湛的酿酒工艺完美融合，呈现出别具一格的杞香型口感。每一滴都散发着浓郁的香气，入口醇厚绵柔，余味悠长。不仅是美酒佳酿，更是好运与福气的象征。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">500ml×6</div><div class="lbl">规格/件</div></div>
+          </div>
+          <span class="p-price">¥88/瓶</span>
+        </div>
+      </div>
+      <!-- 产品24：杞枣活力饮 -->
+      <div class="product-card" data-cat="other">
+        <!-- IMG: 产品-杞枣活力饮 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#e65100,#ff6f00,#ff8f00);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#fff;">杞枣活力饮</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞功能饮品类</span>
+          <h4>杞枣活力饮</h4>
+          <p class="p-desc">精选新疆枸杞，营养丰富；红枣搭配，补气养血；黑加仑加持，富含抗氧化剂；玫瑰茄增色，美容养颜。<br><em>"杞实枣想和你在一起"</em></p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">50ml×10瓶</div><div class="lbl">规格/盒</div></div>
+          </div>
+          <span class="p-price">¥198/盒</span>
+        </div>
+      </div>
+      <!-- 产品25：枸杞咖啡 -->
+      <div class="product-card" data-cat="other">
+        <!-- IMG: 产品-枸杞咖啡 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#3e2723,#4e342e,#5d4037);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph" style="color:#ccc;">果生康枸杞咖啡</span></div></div>
+        <div class="product-body">
+          <span class="p-type">枸杞咖啡类</span>
+          <h4>枸杞咖啡</h4>
+          <p class="p-desc">精选精河枸杞粉与高品质咖啡豆为核心原料。精河枸杞自带18%左右的天然甜度与6.5-8.2g/100g的高活性枸杞多糖，实现"天然营养"与"醇厚口感"的双重保障。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">25克×10</div><div class="lbl">规格/盒</div></div>
+            <div class="p-spec"><div class="val">18%</div><div class="lbl">天然甜度</div></div>
+          </div>
+          <span class="p-price">¥128/盒</span>
+        </div>
+      </div>
+      <!-- 产品26：大桶原浆 -->
+      <div class="product-card" data-cat="other">
+        <!-- IMG: 产品-大桶原浆 -->
+        <div class="product-img"><div style="background:linear-gradient(135deg,#cfd8dc,#90a4ae,#78909c);width:100%;height:100%;display:flex;align-items:center;justify-content:center;"><span class="ph">200L大桶原浆</span></div></div>
+        <div class="product-body">
+          <span class="p-type">原料类 · B2B</span>
+          <h4>大桶原浆</h4>
+          <p class="p-desc">枸杞鲜果经过超声波清洗，消毒灭菌，低温破碎，双道打浆，均质细磨，列管灭菌等几十道工序，最终在无菌环境下罐装进200L无菌铝箔袋。适用客户：食品企业、品牌方、餐饮等。</p>
+          <div class="p-specs">
+            <div class="p-spec"><div class="val">200L</div><div class="lbl">无菌铝箔袋</div></div>
+          </div>
+          <span class="p-price" style="background:#eee;color:#999;">企业定制</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 生产实力 ===== -->
+<section class="section" id="production">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-icon"><i class="fa-solid fa-industry"></i></div>
+      <h2>生产实力</h2>
+      <div class="divider"><i class="fa-solid fa-gears"></i></div>
+      <p>16000㎡精深加工厂 · 13条现代化生产线 · 产学研一体化</p>
+    </div>
+
+    <div class="strength-grid">
+      <!-- IMG: 生产实力-工厂全景 -->
+      <div class="strength-img"><div style="width:100%;height:360px;background:linear-gradient(135deg,#e8f5e9,#a5d6a7,#66bb6a);display:flex;align-items:center;justify-content:center;color:#1a5c1a;font-size:14px;">工厂航拍全景图</div></div>
+      <div>
+        <h3 style="font-size:20px;color:var(--green-dark);margin-bottom:16px;padding-left:14px;border-left:4px solid var(--orange);">工厂介绍</h3>
+        <p style="margin-bottom:12px;color:var(--text-light);font-size:15px;">公司拥有<strong>20000亩</strong>绿色高品质枸杞种植基地，建成<strong>16000平方米</strong>规模化枸杞精深加工厂与<strong>2500平方米</strong>运营标准冷库。</p>
+        <p style="color:var(--text-light);font-size:15px;">主要建设了包括枸杞果汁生产线、枸杞啤酒酿造生产线、灌装线、果酒酿造生产线、灌装线、原浆灌装生产线等在内的<strong>13条生产线</strong>，目前已初步构建起"农业+工业+贸易"产业链一体化格局。</p>
+      </div>
+    </div>
+
+    <div class="production-lines">
+      <div class="pline-card">
+        <div class="pl-icon"><i class="fa-solid fa-wine-bottle"></i></div>
+        <h5>枸杞果酒生产线</h5>
+      </div>
+      <div class="pline-card">
+        <div class="pl-icon"><i class="fa-solid fa-glass-water"></i></div>
+        <h5>枸杞果汁生产线</h5>
+      </div>
+      <div class="pline-card">
+        <div class="pl-icon"><i class="fa-solid fa-beer-mug-empty"></i></div>
+        <h5>啤酒酿造生产线</h5>
+      </div>
+      <div class="pline-card">
+        <div class="pl-icon"><i class="fa-solid fa-droplet"></i></div>
+        <h5>枸杞原浆生产线</h5>
+      </div>
+      <div class="pline-card">
+        <div class="pl-icon"><i class="fa-solid fa-fire"></i></div>
+        <h5>枸杞烘干线</h5>
+      </div>
+      <div class="pline-card">
+        <div class="pl-icon"><i class="fa-solid fa-fill"></i></div>
+        <h5>灌装线</h5>
+      </div>
+    </div>
+
+    <div class="exhibition">
+      <div class="exhibition-content">
+        <h3>多功能展厅</h3>
+        <ul>
+          <li><i class="fa-solid fa-check-circle"></i> <strong>一层1000平方：</strong>枸杞文化、企业文化、企业产品展示</li>
+          <li><i class="fa-solid fa-check-circle"></i> <strong>二层1000平方：</strong>枸杞产品品鉴参观走廊，3间民族特色枸杞直播间</li>
+          <li><i class="fa-solid fa-check-circle"></i> <strong>水源保障：</strong>利用前山洪水资源，计划再建一座15万立方小型调蓄水库</li>
+          <li><i class="fa-solid fa-check-circle"></i> <strong>质量体系：</strong>建立从生产、加工、运输、储藏、销售整个农产品控制管理体系</li>
+        </ul>
+      </div>
+      <!-- IMG: 生产实力-展厅一层 -->
+      <div class="exhibition-img"><div style="width:100%;height:300px;background:linear-gradient(135deg,#fff8e1,#ffecb3,#ffe082);display:flex;align-items:center;justify-content:center;color:#e65100;font-size:14px;">多功能展厅</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 发展历程 ===== -->
+<section class="section" id="history" style="background:var(--bg-gray);">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-icon"><i class="fa-solid fa-timeline"></i></div>
+      <h2>发展历程</h2>
+      <div class="divider"><i class="fa-solid fa-flag"></i></div>
+      <p>从2014到2025 · 从初创到行业标杆</p>
+    </div>
+
+    <div class="timeline" id="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="year">2014</div>
+          <h4>公司成立</h4>
+          <p>2014年7月成立，注册资金2000万元。坐落于新疆最大的枸杞种植生产基地——精河县。精心打造出枸杞鲜果、干果、原浆、精酿啤酒等产品。</p>
+        </div>
+        <!-- IMG: 发展历程-2014成立 -->
+        <div class="timeline-img"><div style="width:100%;height:200px;background:linear-gradient(135deg,#e3f2fd,#bbdefb);display:flex;align-items:center;justify-content:center;color:#1565c0;font-size:14px;">2014年 公司初创</div></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="year">2022</div>
+          <h4>二期扩产</h4>
+          <p>2022年8月，二期厂房强势启动。枸杞果汁酿造线、枸杞啤酒酿造扩充线、瓶装、果酒线等6条生产线，产能大幅提升。</p>
+        </div>
+        <!-- IMG: 发展历程-2022二期 -->
+        <div class="timeline-img"><div style="width:100%;height:200px;background:linear-gradient(135deg,#e8f5e9,#c8e6c9);display:flex;align-items:center;justify-content:center;color:#2e7d32;font-size:14px;">2022年 二期厂房</div></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="year">2023</div>
+          <h4>烘干中心落成</h4>
+          <p>2023年5月，建设建成一套300平米无污染节能枸杞烘干中心，进一步提升枸杞加工品质与效率。</p>
+        </div>
+        <!-- IMG: 发展历程-2023烘干中心 -->
+        <div class="timeline-img"><div style="width:100%;height:200px;background:linear-gradient(135deg,#fff3e0,#ffe0b2);display:flex;align-items:center;justify-content:center;color:#e65100;font-size:14px;">2023年 烘干中心</div></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="year">2024</div>
+          <h4>春季糖酒会</h4>
+          <p>参加2024年3月的春季糖酒会，有效拓展公司业务，并与行业界有成效的交流学习。</p>
+        </div>
+        <!-- IMG: 发展历程-2024糖酒会 -->
+        <div class="timeline-img"><div style="width:100%;height:200px;background:linear-gradient(135deg,#fce4ec,#f8bbd0);display:flex;align-items:center;justify-content:center;color:#c62828;font-size:14px;">2024年 春季糖酒会</div></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="year">2024</div>
+          <h4>第七届枸杞节</h4>
+          <p>2024年7月主办精河县第七届枸杞节及电音节，对当地经济发展有着多方面的积极影响。</p>
+        </div>
+        <!-- IMG: 发展历程-2024枸杞节 -->
+        <div class="timeline-img"><div style="width:100%;height:200px;background:linear-gradient(135deg,#e8f5e9,#81c784);display:flex;align-items:center;justify-content:center;color:#1b5e20;font-size:14px;">2024年 枸杞节</div></div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="year">2024</div>
+          <h4>中欧地理标志贸易洽谈会</h4>
+          <p>于2024年9月25日在北京举办中欧地理标志文化贸易洽谈会暨精河枸杞出口仪式，同日公司举行发车仪式。精河枸杞正式走向国际舞台。</p>
+        </div>
+        <!-- IMG: 发展历程-2024出口仪式 -->
+        <div class="timeline-img"><div style="width:100%;height:200px;background:linear-gradient(135deg,#e3f2fd,#90caf9);display:flex;align-items:center;justify-content:center;color:#0d47a1;font-size:14px;">2024年 出口仪式</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 联系我们 ===== -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-icon"><i class="fa-solid fa-envelope"></i></div>
+      <h2>联系我们</h2>
+      <div class="divider"><i class="fa-solid fa-handshake"></i></div>
+      <p>期待与您的合作 · 诚招全国代理商、经销商</p>
+    </div>
+
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info">
+          <h3>联系方式</h3>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="ci-text">
+              <h5>联系电话</h5>
+              <!-- EDIT: 联系电话 -->
+              <p>0909-5337779</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="ci-text">
+              <h5>公司地址</h5>
+              <!-- EDIT: 公司地址 -->
+              <p>新疆维吾尔自治区博尔塔拉蒙古自治州精河县</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-building"></i></div>
+            <div class="ci-text">
+              <h5>公司全称</h5>
+              <p>精河县天山果业农业科技有限公司</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="ci-icon"><i class="fa-solid fa-globe"></i></div>
+            <div class="ci-text">
+              <h5>运营模式</h5>
+              <p>公司＋基地＋农户 · 走产业化经营之路</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 合作品牌 -->
+        <div class="partners">
+          <h3>合作共赢 · 线上线下渠道</h3>
+          <div class="partner-logos">
+            <div class="partner-logo">切糕王子</div>
+            <div class="partner-logo">西域小白</div>
+            <div class="partner-logo">达令家</div>
+            <div class="partner-logo">乐乐妈</div>
+            <div class="partner-logo">妈妈团</div>
+            <div class="partner-logo">中欧地理标志馆</div>
+            <div class="partner-logo">悉尼馆</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form" id="contactForm">
+        <h3>在线咨询</h3>
+        <div class="form-group">
+          <label>姓名 <span style="color:var(--orange);">*</span></label>
+          <input type="text" id="formName" placeholder="请输入您的姓名">
+        </div>
+        <div class="form-group">
+          <label>联系电话 <span style="color:var(--orange);">*</span></label>
+          <input type="tel" id="formPhone" placeholder="请输入您的联系电话">
+        </div>
+        <div class="form-group">
+          <label>咨询类型 <span style="color:var(--orange);">*</span></label>
+          <select id="formType">
+            <option value="">请选择咨询类型</option>
+            <option value="product">产品咨询</option>
+            <option value="agent">代理合作</option>
+            <option value="other">其他</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>留言内容</label>
+          <textarea id="formMsg" placeholder="请输入您的留言内容..."></textarea>
+        </div>
+        <button class="form-submit" onclick="submitForm()"><i class="fa-solid fa-paper-plane"></i> 提交咨询</button>
+        <p class="form-note">我们会在1-2个工作日内与您联系</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <h3>精河县天山果业农业科技有限公司</h3>
+      <!-- EDIT: 公司英文名称 -->
+      <p class="f-eng">Jinghe County Tianshan Fruit Industry Agricultural Technology Co., Ltd</p>
+      <p style="margin-top:12px;">以"精河枸杞"为核心原料，开发出30余款健康产品。公司始终秉持"绿色农业、科技农业、品牌农业"的发展理念，打造卓越的多品类营销平台。</p>
+    </div>
+    <div class="footer-col">
+      <h4>产品分类</h4>
+      <ul>
+        <li><a href="#products">枸杞干果系列</a></li>
+        <li><a href="#products">精酿啤酒系列</a></li>
+        <li><a href="#products">枸杞原浆系列</a></li>
+        <li><a href="#products">枸杞酒系列</a></li>
+        <li><a href="#products">枸杞咖啡</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>快速链接</h4>
+      <ul>
+        <li><a href="#about">企业简介</a></li>
+        <li><a href="#production">生产实力</a></li>
+        <li><a href="#history">发展历程</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 精河县天山果业农业科技有限公司 版权所有</span>
+    <div class="footer-badges">
+      <span>ISO9001</span>
+      <span>ISO22000</span>
+      <span>HACCP</span>
+      <span>国家绿色食品</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 回到顶部 -->
+<div class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <i class="fa-solid fa-arrow-up"></i>
+</div>
+
+<script>
+// ===== 导航栏滚动效果 =====
+const navbar = document.getElementById('navbar');
+const backTop = document.getElementById('backTop');
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+
+function toggleNav() {
+  hamburger.classList.toggle('active');
+  navLinks.classList.toggle('active');
+}
+function closeNav() {
+  hamburger.classList.remove('active');
+  navLinks.classList.remove('active');
+}
+
+window.addEventListener('scroll', () => {
+  const scrollY = window.scrollY;
+  // 导航栏样式切换
+  if (scrollY > 80) { navbar.classList.add('scrolled'); }
+  else { navbar.classList.remove('scrolled'); }
+  // 回到顶部按钮
+  if (scrollY > 600) { backTop.classList.add('visible'); }
+  else { backTop.classList.remove('visible'); }
+  // 导航高亮
+  updateActiveNav(scrollY);
+});
+
+// ===== 导航高亮 =====
+function updateActiveNav(scrollY) {
+  const sections = document.querySelectorAll('section[id]');
+  const links = document.querySelectorAll('.nav-link');
+  let current = '';
+  sections.forEach(sec => {
+    const top = sec.offsetTop - 120;
+    if (scrollY >= top) { current = sec.getAttribute('id'); }
+  });
+  links.forEach(l => {
+    l.classList.remove('active');
+    if (l.getAttribute('href') === '#' + current) { l.classList.add('active'); }
+  });
+}
+
+// ===== Hero 轮播 =====
+let currentSlide = 0;
+const slides = document.querySelectorAll('.hero-slide');
+const dots = document.querySelectorAll('.hero-dot');
+const totalSlides = slides.length;
+
+function goToSlide(index) {
+  slides[currentSlide].classList.remove('active');
+  dots[currentSlide].classList.remove('active');
+  currentSlide = index;
+  slides[currentSlide].classList.add('active');
+  dots[currentSlide].classList.add('active');
+}
+
+function nextSlide() { goToSlide((currentSlide + 1) % totalSlides); }
+
+dots.forEach(dot => {
+  dot.addEventListener('click', () => goToSlide(parseInt(dot.dataset.i)));
+});
+
+let slideInterval = setInterval(nextSlide, 5000);
+
+// 鼠标悬停暂停轮播
+document.querySelector('.hero').addEventListener('mouseenter', () => clearInterval(slideInterval));
+document.querySelector('.hero').addEventListener('mouseleave', () => {
+  slideInterval = setInterval(nextSlide, 5000);
+});
+
+// ===== 产品分类筛选 =====
+const productTabs = document.querySelectorAll('.product-tab');
+const productCards = document.querySelectorAll('.product-card');
+
+productTabs.forEach(tab => {
+  tab.addEventListener('click', () => {
+    productTabs.forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const cat = tab.dataset.cat;
+    productCards.forEach(card => {
+      if (cat === 'all' || card.dataset.cat === cat) {
+        card.style.display = '';
+        card.style.animation = 'fadeInUp .4s ease forwards';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  });
+});
+
+// ===== 时间轴动画 =====
+const timelineItems = document.querySelectorAll('.timeline-item');
+const observeTimeline = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.2 });
+
+timelineItems.forEach(item => observeTimeline.observe(item));
+
+// ===== 图片懒加载 & 淡入动画 =====
+const fadeEls = document.querySelectorAll('.product-card, .stat-card, .honor-card, .culture-card, .pline-card');
+const observeFade = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.style.opacity = '1';
+      entry.target.style.transform = 'translateY(0)';
+    }
+  });
+}, { threshold: 0.1 });
+
+fadeEls.forEach(el => {
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(20px)';
+  el.style.transition = 'all .5s ease';
+  observeFade.observe(el);
+});
+
+// 立即显示首屏可见元素
+setTimeout(() => {
+  fadeEls.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight) {
+      el.style.opacity = '1';
+      el.style.transform = 'translateY(0)';
+    }
+  });
+}, 200);
+
+// ===== 表单提交 =====
+function submitForm() {
+  const name = document.getElementById('formName').value.trim();
+  const phone = document.getElementById('formPhone').value.trim();
+  const type = document.getElementById('formType').value;
+  const msg = document.getElementById('formMsg').value.trim();
+
+  if (!name) { alert('请输入您的姓名'); return; }
+  if (!phone) { alert('请输入您的联系电话'); return; }
+  if (!type) { alert('请选择咨询类型'); return; }
+
+  // 模拟提交成功
+  const btn = document.querySelector('.form-submit');
+  const originalHTML = btn.innerHTML;
+  btn.innerHTML = '<i class="fa-solid fa-check"></i> 提交成功！';
+  btn.style.background = '#4caf50';
+  setTimeout(() => {
+    btn.innerHTML = originalHTML;
+    btn.style.background = '';
+    document.getElementById('formName').value = '';
+    document.getElementById('formPhone').value = '';
+    document.getElementById('formType').value = '';
+    document.getElementById('formMsg').value = '';
+  }, 3000);
+}
+
+// 移动端点击导航后关闭菜单
+document.querySelectorAll('.nav-link').forEach(link => {
+  link.addEventListener('click', closeNav);
+});
+
+// ===== 页面初始化 =====
+document.addEventListener('DOMContentLoaded', () => {
+  // 初始加载时检查导航状态
+  if (window.scrollY > 80) navbar.classList.add('scrolled');
+});
+</script>
+
+</body>
+</html>
